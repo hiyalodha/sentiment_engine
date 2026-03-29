@@ -1,0 +1,21 @@
+# Python Virtual Environment (CRITICAL)
+venv/
+env/
+ENV/
+.env
+
+# Python Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Node / React Dependencies (CRITICAL)
+node_modules/
+dist/
+build/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

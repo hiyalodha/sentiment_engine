@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+gunicorn
+vadersentiment
+textblob
+spacy
+pandas

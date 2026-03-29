@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  textarea {
+    font-family: inherit;
+  }
+
+  /* Sleek dark scrollbar */
+  ::-webkit-scrollbar         { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track   { background: transparent; }
+  ::-webkit-scrollbar-thumb   { background: #1e293b; border-radius: 99px; }
+  ::-webkit-scrollbar-thumb:hover { background: #334155; }
+}
+
+/* Tailwind v4 animate-in utilities polyfill */
+@layer utilities {
+  .animate-in {
+    animation-duration: 0.4s;
+    animation-fill-mode: both;
+  }
+  .fade-in            { animation-name: fadeIn; }
+  .zoom-in-95         { animation-name: zoomIn95; }
+  .slide-in-from-right-4 { animation-name: slideInRight4; }
+  .slide-in-from-bottom-4 { animation-name: slideInBottom4; }
+
+  @keyframes fadeIn       { from { opacity: 0; }          to { opacity: 1; } }
+  @keyframes zoomIn95     { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+  @keyframes slideInRight4 { from { opacity: 0; transform: translateX(1rem); } to { opacity: 1; transform: translateX(0); } }
+  @keyframes slideInBottom4 { from { opacity: 0; transform: translateY(1rem); } to { opacity: 1; transform: translateY(0); } }
+
+  .duration-500 { animation-duration: 0.5s; }
+}
