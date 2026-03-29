@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_BASE_URL = "http://127.0.0.1:8000";
+const API_BASE_URL = "https://sentiment-engine-gij6.onrender.com";
 
 export const analyzeText = async (text) => {
   try {
